@@ -1,0 +1,21 @@
+<h2> Página de inicio</h2>
+
+{%if nombre %}
+    <h3>Hola {{ nombre }}, bienvenido a la app V2. Aquí tienes tu poema</h3>
+    {% if poema %}
+        <div>
+            {{poema | safe}}
+        </div>
+    {% endif %}
+{% endif %}
+
+{%if img_url %}
+    <h2>El susodicho:</h2>
+    <h3>Previsualizacion</h3>
+    <img_src = "{{img_url}}"", alt="imagen desde URL", style="max-width: 500;"
+    {% endif %}
+{% endif %}
+
+<form action="{{url_for('home')}}" method = "get">
+    <button type="submit">Ir a home</button>
+</form>
